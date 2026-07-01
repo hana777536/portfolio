@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hana Krasniqi is a junior frontend developer building responsive, accessible, and polished web experiences.">
+    <meta name="author" content="Hana Krasniqi">
+    <meta name="theme-color" content="#0F172A">
+    <title>Hana Krasniqi | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="loader" data-loader aria-hidden="true">
+        <div class="loader__mark">HK</div>
+    </div>
+
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="nav__logo" href="#home" aria-label="Hana Krasniqi home">
+                <span>Hana</span> Krasniqi
+            </a>
+
+            <button class="nav__toggle" type="button" data-menu-toggle aria-label="Open navigation menu" aria-controls="primary-menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav__menu" id="primary-menu" data-menu>
+                <li><a class="nav__link active" href="#home">Home</a></li>
+                <li><a class="nav__link" href="#about">About</a></li>
+                <li><a class="nav__link" href="#skills">Skills</a></li>
+                <li><a class="nav__link" href="#services">Services</a></li>
+                <li><a class="nav__link" href="#projects">Projects</a></li>
+                <li><a class="nav__link" href="#experience">Experience</a></li>
+                <li><a class="nav__link" href="#testimonials">Testimonials</a></li>
+                <li><a class="nav__link" href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode">
+                <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" id="home" aria-labelledby="hero-title">
+            <div class="hero__shapes" aria-hidden="true">
+                <span class="shape shape--one"></span>
+                <span class="shape shape--two"></span>
+                <span class="shape shape--three"></span>
+            </div>
+
+            <div class="container hero__grid">
+                <div class="hero__content reveal">
+                    <p class="eyebrow">Available for internships and freelance work</p>
+                    <h1 id="hero-title">Hi, I am <span>Hana Krasniqi</span></h1>
+                    <p class="hero__role">
+                        <span data-typing></span><span class="typing-caret" aria-hidden="true"></span>
+                    </p>
+                    <p class="hero__description">
+                        I design and build clean, responsive web interfaces with thoughtful details, accessible structure, and a strong focus on user experience.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="#projects" data-ripple>View Projects</a>
+                        <a class="btn btn--ghost" href="#contact" data-ripple>Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero__visual reveal" aria-label="Profile illustration placeholder">
+                    <div class="portrait portrait--large">
+                        <div class="portrait__image" role="img" aria-label="Minimal professional profile illustration for Hana Krasniqi">
+                            <img src="./images/AFAD8A6F-3190-4D2E-A006-DAF39B7673AE_1_105_c.jpeg" alt="Hana Krasniqi" loading="eager" data-optional-image>
+                        </div>
+                    </div>
+                    <div class="hero__badge hero__badge--top">Frontend Developer</div>
+                    <div class="hero__badge hero__badge--bottom">Responsive UI</div>
+                </div>
+            </div>
+
+            <a class="scroll-down" href="#about" aria-label="Scroll to about section">
+                <span></span>
+            </a>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">About me</p>
+                    <h2 id="about-title">Building interfaces with clarity and care.</h2>
+                </div>
+
+                <!-- <div class="about__grid">
+                    <div class="about__media reveal">
+                        <div class="portrait">
+                            <div class="portrait__image portrait__image--profile" role="img" aria-label="Profile image placeholder for Hana Krasniqi">
+                                <img src="./images/profile.jpg" alt="Hana Krasniqi portrait" loading="lazy" data-optional-image>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <div class="about__content reveal">
+                        <p>
+                            I am a frontend developer focused on creating modern, accessible, and responsive websites. I enjoy turning ideas into polished digital experiences using semantic HTML, maintainable CSS, and JavaScript that makes interfaces feel smooth and useful.
+                        </p>
+                        <p>
+                            My current focus is growing through personal projects, learning React, improving my design eye, and building work that feels professional from the first click to the smallest interaction.
+                        </p>
+
+                        <div class="info-grid">
+                            <article class="info-card">
+                                <span>Name</span>
+                                <strong>Hana Krasniqi</strong>
+                            </article>
+                            <article class="info-card">
+                                <span>Role</span>
+                                <strong>Frontend Developer</strong>
+                            </article>
+                            <article class="info-card">
+                                <span>Focus</span>
+                                <strong>Responsive UI</strong>
+                            </article>
+                            <article class="info-card">
+                                <span>Status</span>
+                                <strong>Open to work</strong>
+                            </article>
+                        </div>
+
+                        <a class="btn btn--primary" href="./images/Screenshot 2026-07-01 at 02.33.11.png" download data-ripple>Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Skills</p>
+                    <h2 id="skills-title">Tools I use to create polished web experiences.</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal" data-progress="95">
+                        <span class="skill-card__icon">H</span>
+                        <h3>HTML5</h3>
+                        <p>Semantic, accessible page structure.</p>
+                        <div class="progress"><span></span></div>
+                        <strong class="counter" data-target="95">0%</strong>
+                    </article>
+                    <article class="skill-card reveal" data-progress="90">
+                        <span class="skill-card__icon">C</span>
+                        <h3>CSS3</h3>
+                        <p>Responsive layouts and refined visual systems.</p>
+                        <div class="progress"><span></span></div>
+                        <strong class="counter" data-target="90">0%</strong>
+                    </article>
+                    <article class="skill-card reveal" data-progress="82">
+                        <span class="skill-card__icon">JS</span>
+                        <h3>JavaScript</h3>
+                        <p>Interactive behavior with clean vanilla code.</p>
+                        <div class="progress"><span></span></div>
+                        <strong class="counter" data-target="70">0%</strong>
+                    </article>
+                    <article class="skill-card reveal" data-progress="68">
+                        <span class="skill-card__icon">R</span>
+                        <h3>React</h3>
+                        <p>Component-driven interfaces in progress.</p>
+                        <div class="progress"><span></span></div>
+                        <strong class="counter" data-target="32">0%</strong>
+                    </article>
+                    <article class="skill-card reveal" data-progress="78">
+                        <span class="skill-card__icon">G</span>
+                        <h3>Git</h3>
+                        <p>Version control and project workflow basics.</p>
+                        <div class="progress"><span></span></div>
+                        <strong class="counter" data-target="78">0%</strong>
+                    </article>
+                    <article class="skill-card reveal" data-progress="76">
+                        <span class="skill-card__icon">GH</span>
+                        <h3>GitHub</h3>
+                        <p>Project hosting, repositories, and collaboration.</p>
+                        <div class="progress"><span></span></div>
+                        <strong class="counter" data-target="85">0%</strong>
+                    </article>
+                    <article class="skill-card reveal" data-progress="92">
+                        <span class="skill-card__icon">↔</span>
+                        <h3>Responsive Design</h3>
+                        <p>Layouts that work beautifully on every screen.</p>
+                        <div class="progress"><span></span></div>
+                        <strong class="counter" data-target="92">0%</strong>
+                    </article>
+                    <article class="skill-card reveal" data-progress="74">
+                        <span class="skill-card__icon">F</span>
+                        <h3>Figma</h3>
+                        <p>Wireframes, UI decisions, and design handoff.</p>
+                        <div class="progress"><span></span></div>
+                        <strong class="counter" data-target="50">0%</strong>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Services</p>
+                    <h2 id="services-title">Focused services for clean digital products.</h2>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <span class="service-card__icon">⌘</span>
+                        <h3>Frontend Development</h3>
+                        <p>Responsive, accessible pages built with semantic HTML, modern CSS, and thoughtful JavaScript.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-card__icon">◩</span>
+                        <h3>UI/UX Design</h3>
+                        <p>Clean layouts, clear hierarchy, and interaction details that help users move with confidence.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-card__icon">▣</span>
+                        <h3>Responsive Websites</h3>
+                        <p>Mobile-first websites that stay sharp, readable, and easy to use across devices.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Featured projects</p>
+                    <h2 id="projects-title">Selected work with practical frontend focus.</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-card__image project-card__image--one" role="img" aria-label="Dashboard project screenshot placeholder">
+                            <img src="./images/Screenshot 2026-07-01 at 02.19.35.png" alt="TaskFlow Dashboard screenshot" loading="lazy" data-optional-image>
+                        </div>
+                        <div class="project-card__content">
+                            <h3>TaskFlow Dashboard</h3>
+                            <p>A responsive task dashboard concept with clean cards, filters, and performance-focused UI details.</p>
+                            <div class="tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-card__actions">
+                                <a class="btn btn--small btn--primary" href="#" data-ripple>Live Demo</a>
+                                <a class="btn btn--small btn--ghost" href="#" data-ripple>GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-card__image project-card__image--two" role="img" aria-label="Portfolio project screenshot placeholder">
+                            <img src="./images/Screenshot 2026-07-01 at 02.28.03.png" alt="Creative Portfolio screenshot" loading="lazy" data-optional-image>
+                        </div>
+                        <div class="project-card__content">
+                            <h3>Creative Portfolio</h3>
+                            <p>A polished personal website layout with smooth sections, project cards, and contact conversion flow.</p>
+                            <div class="tags">
+                                <span>HTML</span>
+                                <span>CSS Grid</span>
+                                <span>UX</span>
+                            </div>
+                            <div class="project-card__actions">
+                                <a class="btn btn--small btn--primary" href="#" data-ripple>Live Demo</a>
+                                <a class="btn btn--small btn--ghost" href="#" data-ripple>GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-card__image project-card__image--three" role="img" aria-label="Landing page project screenshot placeholder">
+                            <img src="./images/Screenshot 2026-07-01 at 02.25.22.png" alt="Launch Landing Page screenshot" loading="lazy" data-optional-image>
+                        </div>
+                        <div class="project-card__content">
+                            <h3>Launch Landing Page</h3>
+                            <p>A modern landing page prototype with responsive sections, accessible form states, and subtle motion.</p>
+                            <div class="tags">
+                                <span>JavaScript</span>
+                                <span>Responsive</span>
+                                <span>Figma</span>
+                            </div>
+                            <div class="project-card__actions">
+                                <a class="btn btn--small btn--primary" href="#" data-ripple>Live Demo</a>
+                                <a class="btn btn--small btn--ghost" href="#" data-ripple>GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experience" aria-labelledby="experience-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Experience</p>
+                    <h2 id="experience-title">A growing path through frontend development.</h2>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline__item reveal">
+                        <span class="timeline__year">2025</span>
+                        <div class="timeline__content">
+                            <h3>Started Learning Programming</h3>
+                            <p>Built a foundation in HTML, CSS, JavaScript, problem solving, and web fundamentals.</p>
+                        </div>
+                    </article>
+                    <article class="timeline__item reveal">
+                        <span class="timeline__year">2025</span>
+                        <div class="timeline__content">
+                            <h3>Built Personal Projects</h3>
+                            <p>Practiced responsive layouts, reusable sections, interactive forms, and project presentation.</p>
+                        </div>
+                    </article>
+                    <article class="timeline__item reveal">
+                        <span class="timeline__year">2026</span>
+                        <div class="timeline__content">
+                            <h3>Learning React & Modern Frontend Development</h3>
+                            <p>Expanding into component-based workflows, stronger UI systems, and production-ready practices.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats section--compact" aria-label="Portfolio statistics">
+            <div class="container stats__grid">
+                <article class="stat reveal">
+                    <strong data-stat-target="10">0</strong>
+                    <span>Projects</span>
+                </article>
+                <article class="stat reveal">
+                    <strong data-stat-target="8">0</strong>
+                    <span>Technologies</span>
+                </article>
+                <article class="stat reveal">
+                    <strong data-stat-target="100" data-stat-suffix="%">0</strong>
+                    <span>Responsive</span>
+                </article>
+                <article class="stat reveal">
+                    <strong data-stat-target="2">0</strong>
+                    <span>Years Learning</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Testimonials</p>
+                    <h2 id="testimonials-title">What collaborators value about the work.</h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card reveal">
+                        <div class="testimonial-card__header">
+                            <div class="avatar" aria-hidden="true">A</div>
+                            <div>
+                                <h3>Arta Berisha</h3>
+                                <span>Small Business Owner</span>
+                            </div>
+                        </div>
+                        <p>Hana brings a calm, focused approach and pays attention to the details that make a website feel trustworthy.</p>
+                    </article>
+                    <article class="testimonial-card reveal">
+                        <div class="testimonial-card__header">
+                            <div class="avatar" aria-hidden="true">D</div>
+                            <div>
+                                <h3>Dion Morina</h3>
+                                <span>Design Collaborator</span>
+                            </div>
+                        </div>
+                        <p>Her layouts are clean, responsive, and easy to follow. She communicates clearly and keeps improving the work.</p>
+                    </article>
+                    <article class="testimonial-card reveal">
+                        <div class="testimonial-card__header">
+                            <div class="avatar" aria-hidden="true">E</div>
+                            <div>
+                                <h3>Elira Gashi</h3>
+                                <span>Project Partner</span>
+                            </div>
+                        </div>
+                        <p>Working with Hana feels organized and professional. She turns ideas into interfaces that are simple to use.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact" aria-labelledby="contact-title">
+            <div class="container contact__grid">
+                <div class="contact__content reveal">
+                    <p class="eyebrow">Contact</p>
+                    <h2 id="contact-title">Let us build something polished together.</h2>
+                    <p>Have an internship opportunity, freelance project, or collaboration idea? Send a message and I will get back to you.</p>
+                    <div class="contact__links">
+                        <a href="mailto:hana@example.com">hana@example.com</a>
+                        <a href="tel:+38345746106">+383 45 746 106</a>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" data-contact-form novalidate>
+                    <div class="form-row">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" name="firstName" autocomplete="given-name" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-row">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" autocomplete="family-name" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-row">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-row form-row--full">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <small class="error-message"></small>
+                    </div>
+                    <button class="btn btn--primary form-row--full" type="submit" data-ripple>Send Message</button>
+                    <p class="form-status form-row--full" data-form-status role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div>
+                <a class="footer__logo" href="#home">Hana Krasniqi</a>
+                <p>© <span data-year></span> Hana Krasniqi. All rights reserved.</p>
+            </div>
+            <div class="socials" aria-label="Social media links">
+                <a href="https://github.com/hana777536" aria-label="GitHub">GH</a>
+                <a href="https://www.linkedin.com/feed/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BKTgs35P0R6GIkWpj8P7l2A%3D%3D" aria-label="LinkedIn">IN</a>
+                <a href="https://www.instagram.com/hanakrasniqqii/" aria-label="Instagram">IG</a>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+
+    <script src="./script.js"></script>
+</body>
+</html>
